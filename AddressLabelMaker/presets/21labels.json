@@ -1,0 +1,15 @@
+{
+  "name": "21 Labels (A4)",
+  "paper_size": "A4",
+  "label_width": 63.5,
+  "label_height": 38.1,
+  "rows": 7,
+  "columns": 3,
+  "top_margin": 15.0,
+  "bottom_margin": 15.0,
+  "left_margin": 7.0,
+  "right_margin": 7.0,
+  "horizontal_gap": 2.5,
+  "vertical_gap": 0.0,
+  "unit": "mm"
+}

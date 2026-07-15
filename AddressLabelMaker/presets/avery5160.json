@@ -1,0 +1,15 @@
+{
+  "name": "Avery 5160",
+  "paper_size": "Letter",
+  "label_width": 2.625,
+  "label_height": 1.0,
+  "rows": 10,
+  "columns": 3,
+  "top_margin": 0.5,
+  "bottom_margin": 0.5,
+  "left_margin": 0.1875,
+  "right_margin": 0.1875,
+  "horizontal_gap": 0.125,
+  "vertical_gap": 0.0,
+  "unit": "inch"
+}
