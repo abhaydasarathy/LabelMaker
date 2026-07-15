@@ -4,12 +4,12 @@ A modular, production-ready application for parsing addresses and generating pri
 
 ---
 
-### 💖 The Story Behind This Project
+### The Story Behind This Project
 This project was born out of a real-world need: creating clean, properly formatted address labels to place on invitation cards for a sister's wedding. After searching the internet and finding no tools that worked reliably, was easy to use, or offered precise custom dimensions, I went ahead and built this!
 
 ---
 
-## ✨ Features
+## Features
 
 - **Double-Interface Design**:
   - **Web Mode (Recommended)**: A modern, responsive single-page web app with a premium dark-themed UI, live interactive layout preview, color pickers, and drag-and-drop file support.
